@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "huddle",
+  "description": "Your one-man army: a whole product team reviews each task, one plan, then code.",
+  "owner": {
+    "name": "Kamil Woźny"
+  },
+  "plugins": [
+    {
+      "name": "huddle",
+      "description": "A whole product team reviews each task in parallel; one plan; you approve; Claude builds; the roles check the result.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

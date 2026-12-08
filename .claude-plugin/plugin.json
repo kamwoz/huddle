@@ -1,0 +1,10 @@
+{
+  "name": "huddle",
+  "version": "0.1.0",
+  "description": "Your one-man army: a whole product team (security, tech lead, product, UX, marketing and 45 more roles) reviews each task in parallel, their advice becomes one plan, you approve it, Claude builds it, and the roles check the result.",
+  "author": {
+    "name": "Kamil Woźny"
+  },
+  "license": "MIT",
+  "keywords": ["planning", "multi-agent", "roles", "team", "security", "review", "orchestration"]
+}
